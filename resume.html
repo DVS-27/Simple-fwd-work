@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RESUME</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+h1 {
+  font-size: 50px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: slategray;
+}
+h2, h3 {
+  font-size: 40px;
+}
+img {
+  float: left;
+  border: 5px solid black;
+  padding: 10px;
+  margin: 30px; 
+  position:relative;
+  animation:slide 2s ease-out forwards; 
+}
+ol {
+  font-size: 30px;
+}
+ul {
+  font-size: 30px;
+  margin: 30px;
+  display: grid;
+  list-style: none;
+  gap: 10px;
+  border: 1px solid black;
+  grid-template-columns: repeat(3, auto);
+}
+footer {
+  background-color: teal;
+}
+footer p {
+  font-size: 25px;
+}
+ul > li {
+  margin-bottom: 10px;
+}
+a[href*="github"] {
+  color: purple;
+  font-weight: bold;
+}
+table tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+h1::first-letter {
+  font-size: 80px;
+  color: darkred;
+}
+form {
+  border: 10px solid purple;
+  background:radial-gradient(pink,white);
+  position: relative;
+  animation:mymove 5s infinite;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.pagination a {
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+  border: 1px solid #ddd;
+  margin: 0 4px;
+}
+.pagination a.active {
+  background-color: teal;
+  color: white;
+  border: 1px solid teal;
+}
+.pagination a:hover {
+  background-color: #ddd;
+}
+:root {
+  --colorblue: #0000FF;
+}
+.col-1 { width: 8.33%; }
+.col-2 { width: 16.66%; }
+.col-12 { width: 100%; }
+
+@media only screen and (max-width: 480px) {
+  [class*="col-"] {
+    width: 100%;
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(1, 10px);
+  }
+}
+@media only screen and (min-width: 481px) and (max-width: 1024px) {
+  ul{display: grid;
+     grid-column-templates: repeat(2,auto);}
+}
+body{
+  background: linear-gradient(270deg, pink, purple, blue, white);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+}
+
+     animation: gradientShift 12s ease infinite;
+     background-size:400% 400%;}
+h3{background: linear-gradient(purple,black);
+	background-clip:text;
+	color: transparent;}
+@keyframes mymove {
+from { top: 0px; }
+to { top: 20px; }
+}
+@keyframes gradientShift{
+	0%{background-position: 0% 50%;}
+	50%{background-position: 100% 50%;}
+	100%{background-position: 0% 50%;}}
+@keyframes slide{
+	from { left: -100%;}
+	to { left: 0%;}
+}
+</style>
+</head>
+<body>
+<h1>DEVYANSH VEER SINGH</h1>
+<h2>BTech CSE</h2>
+<h3>South Asian University, New Delhi</h3>
+<img src="Photo.png" alt="Image cannot load!" width="15%" height="25%">
+<ol type="1" start="1">Skills
+  <li>Web development: HTML, CSS, JavaScript</li>
+  <li>Systems design: C, C++, Assembly</li>
+  <li>Misc: React skills</li>
+</ol>
+<ul>Education-
+  <li>K-12: Air Force Bal Bharti School</li>
+  <li>Undergraduate: South Asian University</li>
+</ul>
+<ul>Projects
+  <li><a href="https://www.github.com">Example Project</a></li>
+  <li><a href="https://git-scm.com/">Project 2</a></li>
+</ul>
+<table>
+  <tr>
+    <th>S.No</th>
+    <th>Year</th>
+    <th>Grade</th>
+  </tr>
+  <tr>
+    <th>1.</th>
+    <th>Class X</th>
+    <th>A</th>
+  </tr>
+  <tr>
+    <th>2.</th>
+    <th>Class XII</th>
+    <th>A</th>
+  </tr>
+  <tr>
+    <th>3.</th>
+    <th>BTech</th>
+    <th>A</th>
+  </tr>
+</table>
+<hr>
+<div class="pagination">
+<form action="https://google.com" method="post">
+  <label for="rname">Recruiter Name:</label>
+  <input type="text" id="rname" name="rname"><br><br>
+  <label for="cname">Company Name:</label>
+  <input type="text" id="cname" name="cname"><br><br>
+  <label for="rating">Rating:</label>
+  <select name="rating" id="rating" required>
+    <option value="">--Select Rating--</option>
+    <option value="1">1 STAR</option>
+    <option value="2">2 STAR</option>
+    <option value="3">3 STAR</option>
+    <option value="4">4 STAR</option>
+    <option value="5">5 STAR</option>
+  </select><br><br>
+  <input type="checkbox" name="candidate_hired" value="yes"> Candidate Hired?
+</form>
+</div>
+<div class="pagination">
+  <a href="#">&laquo;</a>
+  <a href="#" class="active">1</a>
+  <a href="#">2</a>
+  <a href="#">3</a>
+  <a href="#">&raquo;</a>
+</div>
+<footer>
+  <p>© Devyansh Veer Singh 2026</p>
+  <p><a href="https://www.linkedin.com">LinkedIn</a></p>
+</footer>
+</body>
+</html>
